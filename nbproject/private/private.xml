@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/engine/RuleLoader.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/ui/RulesPanel.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/engine/FirewallEngine.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/ui/AnalyticsPanel.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/firewall/Main.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/ui/Dashboard.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/model/FirewallRule.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/util/Statistics.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/model/Packet.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/ui/DashboardPanel.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/ui/SimulatorPanel.java</file>
+            <file>file:/Users/prathamupreti1/NetBeansProjects/CyberTrackFirewall/src/util/DashboardCard.java</file>
+        </group>
+    </open-files>
+</project-private>
